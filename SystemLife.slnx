@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SystemLife/SystemLife.vcxproj" Id="802a96d4-82c1-492c-8736-925fe1afad6e" />
+</Solution>
