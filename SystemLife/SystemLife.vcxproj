@@ -131,6 +131,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="System\File\File.h" />
+    <ClInclude Include="System\File\Stream.h" />
     <ClInclude Include="System\File\StreamReader.h" />
     <ClInclude Include="System\File\StreamWriter.h" />
   </ItemGroup>

@@ -1,7 +1,7 @@
 #pragma once
 #include <fstream>
 
-class StreamWriter {
+class StreamWriter : Stream{
 private:
 	const char* _path;
 	void addTextInFile(std::ofstream& file, const char* context) {
@@ -9,15 +9,6 @@ private:
 			file << context;
 			file.close();
 		}
-	}
-protected:
-	bool isEmptyOfstream(std::ofstream& file) {
-		if (!file) {
-			std::printf("error: file is not open");
-			throw new std::exception("file is not open");
-			return false;
-		}
-		return true;
 	}
 public:
 

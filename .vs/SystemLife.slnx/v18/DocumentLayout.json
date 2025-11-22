@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\pargev\\source\\repos\\SystemLife\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\System\\File\\StreamReader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|solutionrelative:SystemLife\\System\\File\\StreamReader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|solutionrelative:SystemLife\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\System\\File\\StreamWriter.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|solutionrelative:SystemLife\\System\\File\\StreamWriter.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\System\\File\\StreamReader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|solutionrelative:SystemLife\\System\\File\\StreamReader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\System\\File\\File.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|solutionrelative:SystemLife\\System\\File\\File.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|solutionrelative:SystemLife\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\System\\File\\StreamWriter.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{802A96D4-82C1-492C-8736-925FE1AFAD6E}|SystemLife\\SystemLife.vcxproj|solutionrelative:SystemLife\\System\\File\\StreamWriter.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,17 +26,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "main.cpp",
               "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\main.cpp",
               "RelativeDocumentMoniker": "SystemLife\\main.cpp",
               "ToolTip": "C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\main.cpp",
               "RelativeToolTip": "SystemLife\\main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-11-21T22:46:57.474Z",
               "IsPinned": true,
@@ -50,33 +50,33 @@
               "RelativeDocumentMoniker": "SystemLife\\System\\File\\File.h",
               "ToolTip": "C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\System\\File\\File.h",
               "RelativeToolTip": "SystemLife\\System\\File\\File.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-11-21T23:16:29.404Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "StreamReader.h",
               "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\System\\File\\StreamReader.h",
               "RelativeDocumentMoniker": "SystemLife\\System\\File\\StreamReader.h",
               "ToolTip": "C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\System\\File\\StreamReader.h",
               "RelativeToolTip": "SystemLife\\System\\File\\StreamReader.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-11-21T23:14:23.689Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "StreamWriter.h",
               "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\System\\File\\StreamWriter.h",
               "RelativeDocumentMoniker": "SystemLife\\System\\File\\StreamWriter.h",
               "ToolTip": "C:\\Users\\pargev\\source\\repos\\SystemLife\\SystemLife\\System\\File\\StreamWriter.h",
               "RelativeToolTip": "SystemLife\\System\\File\\StreamWriter.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-11-21T22:49:54.146Z",
               "EditorCaption": ""
